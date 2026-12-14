@@ -1,6 +1,6 @@
 cask "soul-audio-player" do
-  version "0.1.1"
-  sha256 "51a97ddd852d1b9b9af056881b9afc84e83b64e37c753ac4456706dba6960572"
+  version "0.1.2"
+  sha256 "4d87509897e1e35d3e3707b45cd7ef2da07ee096c3d617c88dee51d362401250"
 
   url "https://github.com/soulaudio/player/releases/download/v#{version}/Soul-Audio-Player_#{version}_universal.dmg"
   name "Soul Audio Player"
